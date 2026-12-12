@@ -1,0 +1,6 @@
+{
+  "name": "Super Study",
+  "description": "All-in-one interactive engineering, quantum mechanics, general relativity, electrical engineering, and software engineering workbench for STEM students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
